@@ -81,6 +81,10 @@
 
 `mkinitcpio -p linux`
 
+`pacman -S networkmanager`
+
+`systemctl enable NetworkManager`
+
 `exit`
 
 `umount /mnt/boot`
