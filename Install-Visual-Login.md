@@ -12,4 +12,6 @@ Antes de continuar debes saber que debes desactivar cualquier otro Administrador
 
 `systemctl start lightdm.service`
 
+`reboot`
+
 ***
