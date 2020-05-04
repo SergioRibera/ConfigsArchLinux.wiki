@@ -83,6 +83,8 @@
 
 `systemctl enable NetworkManager`
 
+`pacman -S sudo`
+
 `exit`
 
 `umount /mnt/boot`
@@ -95,9 +97,10 @@
 
 Esta parte de aquí es opcional ya que hasta aquí ya está instalado ArchLinux.
 
-[Instalar un auto loader de escritorio visual](https://github.com/SergioRibera/ConfigsArchLinux/wiki/Install-Visual-Login)
+`sudo pacman -S xorg`
+
+[Instalar un login visual](https://github.com/SergioRibera/ConfigsArchLinux/wiki/Install-Visual-Login)
 
 [Instalar QTile (Administrador de ventanas)](https://github.com/SergioRibera/ConfigsArchLinux/wiki/Install-QTile)
 
 [Custom Console Message](https://github.com/SergioRibera/ConfigsArchLinux/wiki/Custom-Init-Console)
-
