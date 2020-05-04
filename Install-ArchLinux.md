@@ -80,7 +80,12 @@ Luego Procedemos a establecer el sistema de archivos para cada partición:
 ***
 `grub-mkconfig -o /boot/grub/grub.cfg`
 ***
-####### mkinitcpio -p linux
+`mkinitcpio -p linux`
+
+`pacman -S networkmanager`
+
+`systemctl enable NetworkManager`
+
 ***
 `exit`
 ***
