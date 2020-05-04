@@ -2,7 +2,7 @@
 
 `loadkeys es`
 `cfdisk`
-* > `dos`
+* `dos`
 	* `/dev/sda1		1G	Boot`
 	* `/dev/sda2		2G	swap`
 	* `/dev/sda3  	        Free Space`
