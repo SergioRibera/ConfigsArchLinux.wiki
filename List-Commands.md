@@ -79,7 +79,7 @@
 
 `grub-mkconfig -o /boot/grub/grub.cfg`
 
-####### mkinitcpio -p linux
+`mkinitcpio -p linux`
 
 `exit`
 
