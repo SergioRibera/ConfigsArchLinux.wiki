@@ -86,6 +86,8 @@ Luego Procedemos a establecer el sistema de archivos para cada partición:
 
 `systemctl enable NetworkManager`
 
+`pacman -S sudo`
+
 ***
 `exit`
 ***
@@ -98,6 +100,8 @@ Luego Procedemos a establecer el sistema de archivos para cada partición:
 # Instalar un entorno gráfico
 
 Esta parte de aquí es opcional ya que hasta aquí ya está instalado ArchLinux.
+
+`sudo pacman -S xorg`
 
 [Instalar un auto loader de escritorio visual](https://github.com/SergioRibera/ConfigsArchLinux/wiki/Install-Visual-Login)
 
