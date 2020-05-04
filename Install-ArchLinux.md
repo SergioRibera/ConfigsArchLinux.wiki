@@ -94,3 +94,13 @@ Luego Procedemos a establecer el sistema de archivos para cada partición:
 `umount /mnt`
 ***
 `reboot`
+
+# Instalar un entorno gráfico
+
+Esta parte de aquí es opcional ya que hasta aquí ya está instalado ArchLinux.
+
+[Instalar un auto loader de escritorio visual](https://github.com/SergioRibera/ConfigsArchLinux/wiki/Install-Visual-Login)
+
+[Instalar QTile (Administrador de ventanas)](https://github.com/SergioRibera/ConfigsArchLinux/wiki/Install-QTile)
+
+[Custom Console Message](https://github.com/SergioRibera/ConfigsArchLinux/wiki/Custom-Init-Console)
