@@ -11,46 +11,76 @@
 	`yes`
 	`Quit`
 
-`mkfs.ext4 /dev/sda1`\n
+`mkfs.ext4 /dev/sda1`
+***
 `mkswap /dev/sda2`
+***
 `swapon /dev/sda2`
+***
 `mkfs.ext4 /dev/sda3`
+***
 `mount /dev/sda3 /mnt`
+***
 `mkdir /mnt/boot /mnt/var /mnt/home`
+***
 `mount /dev/sda1 /mnt/boot`
+***
 `ping -c 3 www.google.com`
+***
 `pacstrap /mnt base linux linux-firmware`
+***
 `pacman -Syu`
+***
 `pacstrap /mnt grub-bios`
-
+***
 `genfstab -p /mnt >> /mnt/etc/fstab`
+***
 `arch-chroot /mnt /bin/bash`
+***
 `pacman -S nano`
+***
 `nano /etc/locale.gen`
 	* `configure Languaje, Example.- LANG=es_BO.UTF-8`
 	
 	* `ctrl + o`
 	* `ctrl + x`
 `locale-gen`
+***
 `echo LANG=es_BO.UTF-8 >> /etc/locale.conf`
+***
 `export LANG=es_BO.UTF-8`
+***
 `rm -rf /etc/localtime`
+***
 `ln -s /usr/share/zoneinfo/America/La_Paz /etc/localtime`
+***
 `echo SergioRibera > /etc/hostname`
+***
 `pacman -S dhcpcd`
+***
 `systemctl enable dhcpcd.service`
+***
 `passwd root`
+***
 # Add User
 `useradd -m -g users -G wheel -s /bin/bash sergioribera`
+***
 `passwd sergioribera`
+***
 `nano /etc/sudoers`
 	* `root ALL=(ALL) ALL`
 	* `sergioribera ALL=(ALL) ALL`
 # Continue Install
 `grub-install /dev/sda`
+***
 `grub-mkconfig -o /boot/grub/grub.cfg`
+***
 ####### mkinitcpio -p linux
+***
 `exit`
+***
 `umount /mnt/boot`
+***
 `umount /mnt`
+***
 `reboot`
