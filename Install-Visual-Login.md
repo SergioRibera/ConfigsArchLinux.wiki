@@ -8,6 +8,8 @@ Antes de continuar debes saber que debes desactivar cualquier otro Administrador
 
 `sudo pacman -S lightdm`
 
+`sudo pacman -S lightdm-gtk-greeter lightdm-gtk-greeter-settings`
+
 `systemctl enable lightdm.service`
 
 `systemctl start lightdm.service`
