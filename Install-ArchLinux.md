@@ -1,6 +1,7 @@
 # Installation Arch Linux wiki!
 
 `loadkeys es`
+***
 `cfdisk`
 * `dos`
 	* `/dev/sda1		1G	Boot`
@@ -39,7 +40,7 @@
 ***
 `pacman -S nano`
 ***
-`nano /etc/locale.gen`
+* `nano /etc/locale.gen`
 	* `configure Languaje, Example.- LANG=es_BO.UTF-8`
 	
 	* `ctrl + o`
@@ -67,7 +68,7 @@
 ***
 `passwd sergioribera`
 ***
-`nano /etc/sudoers`
+* `nano /etc/sudoers`
 	* `root ALL=(ALL) ALL`
 	* `sergioribera ALL=(ALL) ALL`
 # Continue Install
