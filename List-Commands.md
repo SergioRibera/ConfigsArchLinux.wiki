@@ -33,8 +33,6 @@
 
 `pacstrap /mnt base linux linux-firmware`
 
-`pacman -Syu`
-
 `pacstrap /mnt grub-bios`
 
 `genfstab -p /mnt >> /mnt/etc/fstab`
