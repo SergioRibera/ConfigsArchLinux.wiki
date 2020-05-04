@@ -1,23 +1,27 @@
 # Installation Arch Linux wiki!
 
-`loadkeys es`
+Cargamos el teclado en español para trabajar más cómodos con: `loadkeys es`
 ***
-`cfdisk`
+Comenzamos con la configuración de las particiones de disco con la herramienta de consola: `cfdisk`.
+
+Seleccionamos la opción `dos` y configuramos nuestras particiones de la siguiente manera donde `sda1` es booteable, `sda2` es swap (memoria virtual de ram, es decir que cuando fisicamente se quede sin memoria ocupará esta memoria virtual) y `sda3` nuestro almacenamiento personal
 * `dos`
 	* `/dev/sda1		1G	Boot`
 	* `/dev/sda2		2G	swap`
 	* `/dev/sda3  	        Free Space`
 
-	`Write`
-	`yes`
-	`Quit`
+Cuando tengamos las configuraciones listas, procedemos a escribir los cambios con: `Write`, aceptamos escribiendo `yes`
+y por último precionamos `Quit` para salir y continuar.
+
+
+Luego Procedemos a establecer el sistema de archivos para cada partición:
 
 `mkfs.ext4 /dev/sda1`
-***
+
 `mkswap /dev/sda2`
-***
+
 `swapon /dev/sda2`
-***
+
 `mkfs.ext4 /dev/sda3`
 ***
 `mount /dev/sda3 /mnt`
