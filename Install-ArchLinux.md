@@ -103,7 +103,7 @@ Esta parte de aquí es opcional ya que hasta aquí ya está instalado ArchLinux.
 
 `sudo pacman -S xorg`
 
-[Instalar un auto loader de escritorio visual](https://github.com/SergioRibera/ConfigsArchLinux/wiki/Install-Visual-Login)
+[Instalar un login visual](https://github.com/SergioRibera/ConfigsArchLinux/wiki/Install-Visual-Login)
 
 [Instalar QTile (Administrador de ventanas)](https://github.com/SergioRibera/ConfigsArchLinux/wiki/Install-QTile)
 
