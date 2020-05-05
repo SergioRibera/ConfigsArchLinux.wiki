@@ -4,4 +4,4 @@ Para esto usaremos `localectl` tal como se muestra en el video https://www.youtu
 
 En mi caso el comando queda así 
 
-`localectl set-xll-keymap genius latam deadtilde`
+`localectl set-x11-keymap latam genius deadtilde`
