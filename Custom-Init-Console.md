@@ -14,7 +14,7 @@ El cual nos debe quedar exactamente así:
 
 ***
 
-# ~/.bashrc
+#~/.bashrc
 
 [[ $- != *i* ]] && return
 
