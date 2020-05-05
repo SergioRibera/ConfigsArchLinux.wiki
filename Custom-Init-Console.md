@@ -12,12 +12,16 @@ Luego procedemos a crear o editar el archivo `.bashrc`:
 
 El cual nos debe quedar exactamente así:
 
-`# ~/.bashrc`
+***
 
-`[[ $- != *i* ]] && return`
+# ~/.bashrc
 
-`alias ls='ls --color=auto'`
+[[ $- != *i* ]] && return
 
-`archey3`
+alias ls='ls --color=auto'
 
-`PS1='\[\033[01;32m\]\u@\h\[\033[0;37m\]:\w\$ '`
+archey3
+
+PS1='\[\033[01;32m\]\u@\h\[\033[0;37m\]:\w\$ '
+
+***
