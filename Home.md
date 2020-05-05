@@ -4,7 +4,7 @@ Aqui te muestro como instalar ArchLinux, suponiendo que ya tienes descargada la 
 
 
 
-Es este explico los comandos además de mostrate como instalar ArchLinux
+En este explico los comandos además de mostrate como instalar ArchLinux
 - [Install ArchLinux](https://github.com/SergioRibera/ConfigsArchLinux/wiki/Install-ArchLinux)
 
 En este, solo hay un listado de los comandos que uso
