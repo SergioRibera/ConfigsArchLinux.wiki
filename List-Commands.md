@@ -104,3 +104,5 @@ Esta parte de aquí es opcional ya que hasta aquí ya está instalado ArchLinux.
 [Instalar QTile (Administrador de ventanas)](https://github.com/SergioRibera/ConfigsArchLinux/wiki/Install-QTile)
 
 [Custom Console Message](https://github.com/SergioRibera/ConfigsArchLinux/wiki/Custom-Init-Console)
+
+[Configuraciones Extras (Keyboard)](https://github.com/SergioRibera/ConfigsArchLinux/wiki/Extra-Settings-(Keyboard,-VMware))
