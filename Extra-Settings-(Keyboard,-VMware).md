@@ -22,7 +22,10 @@ De cualquier manera, como sea posible hay que editar o crear el archivo
 
 con el siguiente contenido:
 
+
+***
 [daemon]
+
 WaylandEnable=false
 
 [security]
@@ -32,8 +35,9 @@ WaylandEnable=false
 [chooser]
 
 [debug]
-#Enable=true
 
+#Enable=true
+***
 
 guardamos y apagamos la maquina, luego volvemos a iniciar
 
