@@ -1,6 +1,6 @@
 # Welcome to the ConfigsArchLinux wiki!
 
-Aqui te muestro como instalar ArchLinux, suponiendo que ya tienes descargada la `iso` del sistema, si no la tienes puedes descargarla aquí, si ya la tienes puedes seguir con uno de estos enlaces:
+Aqui te muestro como instalar ArchLinux, suponiendo que ya tienes descargada la `iso` del sistema, si no la tienes puedes descargarla [aquí](https://www.archlinux.org/download/), si ya la tienes puedes seguir con uno de estos enlaces:
 
 
 
